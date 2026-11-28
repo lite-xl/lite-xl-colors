@@ -35,3 +35,9 @@ style.bracketmatch_color = { common.color "#8197bf" } -- bracketmatch
 style.guide = { common.color "#3b3b3b" }
 style.guide_highlight = { common.color "#5b5b5b" }              -- indentguide
 style.guide_width = 1                                 -- indentguide
+style.lint = {                                         -- lintplus
+    info = style.syntax["normal"],
+    hint = style.syntax["function"],
+    warning = style.syntax["keyword2"],
+    error = style.syntax["number"]
+}
